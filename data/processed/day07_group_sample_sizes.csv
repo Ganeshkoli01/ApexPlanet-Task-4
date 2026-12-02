@@ -1,0 +1,6 @@
+Comparison,Group_1,n1,Mean_1,SD_1,Group_2,n2,Mean_2,SD_2,Levene_F,Levene_p,Equal_Var_Assumed
+H-T1: Customer_Type,Repeat Buyer,105,154036.21,122959.44,One-Time Buyer,895,137682.28,112964.38,1.3714,0.2419,True
+H-T2: Quarter (Q4 vs Q3),Q4-2025,259,144511.43,114119.75,Q3-2025,237,128162.85,111537.81,0.6751,0.4117,True
+H-T3: Day_Type,Weekday,712,141893.71,114380.54,Weekend,288,133233.06,113365.9,0.5209,0.4706,True
+H-T4: Is_Electronics,Electronics,354,143442.32,117601.79,Non-Electronics,646,137183.99,112165.38,0.3949,0.5299,True
+H-T5: City_Tier (Known),Tier-1 Metro,735,141757.82,116009.92,Tier-2,252,133598.52,106283.1,1.2389,0.2659,True

@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Missing_Cells,Exact_Duplicates,Unique_Order_IDs,Unique_Customers,Total_Revenue,Total_Quantity
+Raw Excel (Sales_Dataset),1000,12,33,0,992,947,139399439.65,5435
+Task 1 (day10_final_dataset),1000,18,0,0,992,947,139399439.65,5435
+Task 2 (sales_dataset_cleaned),1000,23,0,0,992,947,139399439.65,5435
+Task 3 (cleaned_dataset),1000,28,0,0,1000,947,139399439.65,5435
